@@ -1,0 +1,36 @@
+name: techietad
+description: "A tech learning platform for Child"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2  # Added provider dependency correctly
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/banner1.jpg
+    - assets/banner2.jpg
+    - assets/banner3.jpg
+    - assets/contest1.jpg
+    - assets/contest2.jpg
+    - assets/contest3.jpg
+    - assets/cat.png
+    - assets/icons/cat1.png
+    - assets/icons/cat2.png
+    - assets/icons/cat3.png
+    - assets/icons/cat_walk.png
+    - assets/icons/cat_turn.png
+    - assets/icons/cat_jump.png
